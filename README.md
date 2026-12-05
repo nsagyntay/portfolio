@@ -1,8 +1,8 @@
 # Personal Portfolio Website — Sagyntay Nazerke
 
-A personal portfolio website in **Kazakh, Russian and English**, built with an AI-assisted (vibe-coding) workflow for the Software Engineering course at KBTU (TSIS #01).
+A personal portfolio website in **Kazakh, Russian and English**, built with an AI-assisted (vibe-coding) workflow for the Software Engineering course at KBTU.
 
-**Live site:** [InfinityFree HTTPS link]
+**Live site:** https://24b031985.freedev.app
 
 ## Features
 - One-page website: Home, About Me, Education, Skills, Projects, Achievements, Interests, Activities, Future Plans, Contact
