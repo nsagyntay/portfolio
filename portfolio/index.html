@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sagyntay Nazerke — Personal Portfolio</title>
+  <meta name="description" content="Personal study portfolio of Sagyntay Nazerke, Information Systems student at KBTU.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">
+        <span class="logo-mark" aria-hidden="true">SN</span>
+        <span class="logo-text" data-i18n="brand">Nazerke</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation" data-i18n-aria="navLabel">
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#about" data-i18n="nav.about">About Me</a></li>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#achievements" data-i18n="nav.achievements">Achievements</a></li>
+          <li><a href="#interests" data-i18n="nav.interests">Interests</a></li>
+          <li><a href="#activities" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Future Plans</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Choose language" data-i18n-aria="langGroup">
+          <button type="button" class="lang-btn" data-lang="kk" lang="kk" aria-label="Қазақ тілі" aria-pressed="false">KZ</button>
+          <button type="button" class="lang-btn" data-lang="ru" lang="ru" aria-label="Русский язык" aria-pressed="false">RU</button>
+          <button type="button" class="lang-btn" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-controls="nav-list" aria-expanded="false" aria-label="Open menu">
+          <span class="menu-icon" aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Home -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <p class="hero-greeting" data-i18n="hero.greeting">Hello, I'm</p>
+        <h1 id="hero-title" class="hero-name" data-i18n="name">Sagyntay Nazerke</h1>
+        <p class="hero-role" data-i18n="hero.role">Information Systems student at KBTU</p>
+        <p class="hero-text" data-i18n="hero.text">Welcome to my personal portfolio. Here you can learn about my studies, projects and achievements.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#projects" data-i18n="hero.btnProjects">View my projects</a>
+          <a class="btn btn-outline" href="#contact" data-i18n="hero.btnContact">Contact me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section reveal" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title" class="section-title" data-i18n="about.title">About Me</h2>
+        <div class="card about-card">
+          <p data-i18n="about.text1">My name is Sagyntay Nazerke. I study Information Systems at the School of Information Technology and Engineering (SITE) of Kazakh-British Technical University.</p>
+          <p data-i18n="about.text2">I graduated from School No. 44 in Karkaraly. In my free time I play chess, swim and volunteer at sports events. My goal is to become a UI/UX designer.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section section-alt reveal" aria-labelledby="education-title">
+      <div class="container">
+        <h2 id="education-title" class="section-title" data-i18n="education.title">Education</h2>
+        <div class="grid grid-2">
+          <article class="card">
+            <span class="badge" data-i18n="edu.kbtu.status">Current studies</span>
+            <h3 class="card-title" data-i18n="edu.kbtu.name">Kazakh-British Technical University (KBTU)</h3>
+            <p data-i18n="edu.kbtu.school">School of Information Technology and Engineering (SITE)</p>
+            <p class="muted" data-i18n="edu.kbtu.major">Major: Information Systems</p>
+          </article>
+          <article class="card">
+            <span class="badge badge-soft" data-i18n="edu.school.status">Previous school</span>
+            <h3 class="card-title" data-i18n="edu.school.name">School No. 44, Karkaraly</h3>
+            <p data-i18n="edu.school.detail">Secondary education</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section reveal" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title" class="section-title" data-i18n="skills.title">Skills</h2>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3 class="card-title" data-i18n="skills.subjectsTitle">Completed subjects</h3>
+            <ul class="check-list">
+              <li data-i18n="skills.webdev">Web Development</li>
+              <li data-i18n="skills.oop">Object-Oriented Programming (OOP)</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 class="card-title" data-i18n="skills.techTitle">Technologies I have used</h3>
+            <ul class="tag-list">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">Java</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section-alt reveal" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title" class="section-title" data-i18n="projects.title">Projects</h2>
+        <div class="grid grid-2">
+          <article class="card project-card">
+            <div class="project-icon" aria-hidden="true"><i class="fa-solid fa-globe"></i></div>
+            <h3 class="card-title" data-i18n="proj1.title">Personal Portfolio Website</h3>
+            <p data-i18n="proj1.text">This website: a responsive one-page portfolio that switches between Kazakh, Russian and English.</p>
+            <ul class="tag-list">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag" data-i18n="proj1.tag">3 languages</li>
+            </ul>
+          </article>
+          <article class="card project-card">
+            <div class="project-icon" aria-hidden="true"><i class="fa-solid fa-building-columns"></i></div>
+            <h3 class="card-title" data-i18n="proj2.title">Research-Oriented University System</h3>
+            <p data-i18n="proj2.text">A group project written in Java and based on the principles of object-oriented programming.</p>
+            <ul class="tag-list">
+              <li class="tag">Java</li>
+              <li class="tag" data-i18n="proj2.tagOop">OOP</li>
+              <li class="tag" data-i18n="proj2.tag">Group project</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements" class="section reveal" aria-labelledby="achievements-title">
+      <div class="container">
+        <h2 id="achievements-title" class="section-title" data-i18n="achievements.title">Achievements</h2>
+        <ul class="grid grid-3 plain-list">
+          <li class="card feature-card">
+            <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-chess-knight"></i></span>
+            <p data-i18n="ach.category">1st category in chess</p>
+          </li>
+          <li class="card feature-card">
+            <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-trophy"></i></span>
+            <p data-i18n="ach.tournaments">Prize-winner of international and regional chess tournaments</p>
+          </li>
+          <li class="card feature-card">
+            <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-square-root-variable"></i></span>
+            <p data-i18n="ach.olympiads">Participant of mathematics olympiads</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Interests -->
+    <section id="interests" class="section section-alt reveal" aria-labelledby="interests-title">
+      <div class="container">
+        <h2 id="interests-title" class="section-title" data-i18n="interests.title">Interests</h2>
+        <p class="section-intro" data-i18n="interests.intro">What I enjoy doing in my free time.</p>
+        <ul class="grid grid-2 plain-list">
+          <li class="card feature-card feature-row">
+            <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-chess"></i></span>
+            <h3 class="card-title" data-i18n="interests.chess">Chess</h3>
+          </li>
+          <li class="card feature-card feature-row">
+            <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-person-swimming"></i></span>
+            <h3 class="card-title" data-i18n="interests.swimming">Swimming</h3>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Activities -->
+    <section id="activities" class="section reveal" aria-labelledby="activities-title">
+      <div class="container">
+        <h2 id="activities-title" class="section-title" data-i18n="activities.title">Activities</h2>
+        <article class="card feature-card feature-row">
+          <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-hand-holding-heart"></i></span>
+          <div>
+            <h3 class="card-title" data-i18n="activities.volTitle">Volunteering at sports events</h3>
+            <p data-i18n="activities.volText">I help as a volunteer at sports events.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Future plans -->
+    <section id="plans" class="section section-alt reveal" aria-labelledby="plans-title">
+      <div class="container">
+        <h2 id="plans-title" class="section-title" data-i18n="plans.title">Future Plans</h2>
+        <div class="card plans-card">
+          <span class="feature-icon" aria-hidden="true"><i class="fa-solid fa-pen-ruler"></i></span>
+          <p data-i18n="plans.text">My goal is to become a UI/UX designer and create interfaces that are clear and easy to use.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section reveal" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title" class="section-title" data-i18n="contact.title">Contact</h2>
+        <p class="section-intro" data-i18n="contact.text">Write to me by email or take a look at my work on GitHub.</p>
+        <ul class="contact-list plain-list">
+          <li>
+            <a class="contact-link" href="mailto:sagyntajnazerke@gmail.com">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <span>
+                <span class="contact-label" data-i18n="contact.email">Email</span>
+                <span class="contact-value">sagyntajnazerke@gmail.com</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-link" href="https://github.com/nsagyntay" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              <span>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/nsagyntay</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+        <p class="privacy-note">
+          <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+          <span data-i18n="contact.privacy">This is a personal study portfolio. It does not collect any personal data.</span>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> <span data-i18n="name">Sagyntay Nazerke</span></p>
+      <p class="muted" data-i18n="footer.made">Made with HTML, CSS and JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="translations.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
