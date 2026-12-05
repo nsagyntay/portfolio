@@ -59,7 +59,6 @@ const TRANSLATIONS = {
     "proj1.tag": "3 languages",
     "proj2.title": "Research-Oriented University System",
     "proj2.text": "A group project written in Java and based on the principles of object-oriented programming.",
-    "proj2.tagOop": "OOP",
     "proj2.tag": "Group project",
 
     "achievements.title": "Achievements",
@@ -143,9 +142,8 @@ const TRANSLATIONS = {
     "proj1.title": "Личный сайт-портфолио",
     "proj1.text": "Этот сайт: адаптивное одностраничное портфолио с переключением между казахским, русским и английским языками.",
     "proj1.tag": "3 языка",
-    "proj2.title": "Research-Oriented University System",
+    "proj2.title": "Система для исследовательского университета",
     "proj2.text": "Групповой проект на Java, построенный на принципах объектно-ориентированного программирования.",
-    "proj2.tagOop": "ООП",
     "proj2.tag": "Групповой проект",
 
     "achievements.title": "Достижения",
@@ -222,16 +220,15 @@ const TRANSLATIONS = {
     "skills.title": "Дағдылар",
     "skills.subjectsTitle": "Оқып бітірген пәндер",
     "skills.webdev": "Веб-әзірлеу",
-    "skills.oop": "Объектіге бағдарланған бағдарламалау (ОББ)",
+    "skills.oop": "Объектіге бағдарланған бағдарламалау (OOP)",
     "skills.techTitle": "Технологиялар",
 
     "projects.title": "Жобалар",
     "proj1.title": "Жеке портфолио сайты",
     "proj1.text": "Осы сайт: қазақ, орыс және ағылшын тілдері арасында ауысатын, кез келген экранға бейімделген бір беттік портфолио.",
     "proj1.tag": "3 тіл",
-    "proj2.title": "Research-Oriented University System",
+    "proj2.title": "Зерттеу университетіне арналған жүйе",
     "proj2.text": "Объектіге бағдарланған бағдарламалау қағидаттарына негізделген, Java тілінде жазылған топтық жоба.",
-    "proj2.tagOop": "ОББ",
     "proj2.tag": "Топтық жоба",
 
     "achievements.title": "Жетістіктер",

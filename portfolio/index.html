@@ -115,51 +115,46 @@
               <span class="card-icon" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
               <h3 id="education-title" class="card-title" data-i18n="education.title">Education</h3>
             </div>
-            <ol class="timeline">
+            <ol class="edu-list">
               <li>
                 <span class="chip chip-peach" data-i18n="edu.kbtu.status">Now</span>
-                <p class="timeline-title" data-i18n="edu.kbtu.name">Kazakh-British Technical University (KBTU)</p>
-                <p data-i18n="edu.kbtu.school">School of Information Technology and Engineering (SITE)</p>
-                <p class="muted" data-i18n="edu.kbtu.major">Major: Information Systems</p>
+                <p class="edu-name" data-i18n="edu.kbtu.name">Kazakh-British Technical University (KBTU)</p>
+                <p class="edu-meta" data-i18n="edu.kbtu.school">School of Information Technology and Engineering (SITE)</p>
+                <p class="edu-meta" data-i18n="edu.kbtu.major">Major: Information Systems</p>
               </li>
               <li>
                 <span class="chip" data-i18n="edu.school.status">Before</span>
-                <p class="timeline-title" data-i18n="edu.school.name">School No. 44, Karkaraly</p>
+                <p class="edu-name" data-i18n="edu.school.name">School No. 44, Karkaraly</p>
               </li>
             </ol>
           </section>
 
-          <!-- Future plans (dark card) -->
-          <section id="plans" class="card card-plans card-dark reveal" aria-labelledby="plans-title" style="--d: 1">
-            <div class="card-top">
-              <span class="card-icon" aria-hidden="true"><i class="fa-solid fa-pen-ruler"></i></span>
-              <h3 id="plans-title" class="card-title" data-i18n="plans.title">Future Plans</h3>
-            </div>
-            <p class="plans-text" data-i18n="plans.text">My goal is to become a UI/UX designer.</p>
-          </section>
-
           <!-- Skills -->
-          <section id="skills" class="card card-skills reveal" aria-labelledby="skills-title">
+          <section id="skills" class="card card-skills reveal" aria-labelledby="skills-title" style="--d: 1">
             <div class="card-top">
               <span class="card-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
               <h3 id="skills-title" class="card-title" data-i18n="skills.title">Skills</h3>
             </div>
-            <p class="mini-label" data-i18n="skills.subjectsTitle">Completed subjects</p>
-            <ul class="check-list">
-              <li data-i18n="skills.webdev">Web Development</li>
-              <li data-i18n="skills.oop">Object-Oriented Programming (OOP)</li>
-            </ul>
-            <p class="mini-label" data-i18n="skills.techTitle">Technologies</p>
-            <ul class="tags">
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JavaScript</li>
-              <li>Java</li>
-            </ul>
+            <div class="skill-group">
+              <p class="mini-label" data-i18n="skills.subjectsTitle">Completed subjects</p>
+              <ul class="check-list">
+                <li data-i18n="skills.webdev">Web Development</li>
+                <li data-i18n="skills.oop">Object-Oriented Programming (OOP)</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <p class="mini-label" data-i18n="skills.techTitle">Technologies</p>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Java</li>
+              </ul>
+            </div>
           </section>
 
           <!-- Projects -->
-          <section id="projects" class="card card-projects reveal" aria-labelledby="projects-title" style="--d: 1">
+          <section id="projects" class="card card-projects reveal" aria-labelledby="projects-title">
             <div class="card-top">
               <span class="card-icon" aria-hidden="true"><i class="fa-solid fa-layer-group"></i></span>
               <h3 id="projects-title" class="card-title" data-i18n="projects.title">Projects</h3>
@@ -182,7 +177,7 @@
                 <p data-i18n="proj2.text">A group project written in Java and based on the principles of object-oriented programming.</p>
                 <ul class="tags">
                   <li>Java</li>
-                  <li data-i18n="proj2.tagOop">OOP</li>
+                  <li>OOP</li>
                   <li data-i18n="proj2.tag">Group project</li>
                 </ul>
               </article>
@@ -224,6 +219,15 @@
               <li><i class="fa-solid fa-basketball" aria-hidden="true"></i><span data-i18n="act.basketball">Former member of a basketball club</span></li>
               <li><i class="fa-solid fa-chess-board" aria-hidden="true"></i><span data-i18n="act.chessClub">Member of a chess club</span></li>
             </ul>
+          </section>
+
+          <!-- Future plans (dark, full-width banner) -->
+          <section id="plans" class="card card-plans card-dark reveal" aria-labelledby="plans-title">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true"><i class="fa-solid fa-pen-ruler"></i></span>
+              <h3 id="plans-title" class="card-title" data-i18n="plans.title">Future Plans</h3>
+            </div>
+            <p class="plans-text" data-i18n="plans.text">My goal is to become a UI/UX designer.</p>
           </section>
 
         </div>

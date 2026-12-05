@@ -429,26 +429,31 @@ html[lang="kk"] .hero-title { max-width: 16ch; }
 .about-text p:not(.lead) { color: var(--ink-soft); font-size: 1.08rem; max-width: 60ch; }
 
 /* ---------- Bento grid ---------- */
+/* Desktop layout (6 columns):
+   Education | Skills
+   Projects (full width)
+   Achievements | Interests | Activities
+   Future Plans (full width banner) */
 .bento {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: clamp(14px, 1.6vw, 20px);
+  gap: clamp(16px, 2vw, 24px);
 }
 
-.card-education    { grid-column: span 4; }
-.card-plans        { grid-column: span 2; }
-.card-skills       { grid-column: span 2; }
-.card-projects     { grid-column: span 4; }
+.card-education    { grid-column: span 3; }
+.card-skills       { grid-column: span 3; }
+.card-projects     { grid-column: span 6; }
 .card-achievements { grid-column: span 2; }
 .card-interests    { grid-column: span 2; }
 .card-activities   { grid-column: span 2; }
+.card-plans        { grid-column: span 6; }
 
 .card {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 20px;
-  padding: clamp(22px, 2.6vw, 32px);
+  gap: 24px;
+  padding: clamp(24px, 3vw, 36px);
   border-radius: var(--radius-lg);
   background: var(--card);
   border: 1px solid rgba(255, 255, 255, 0.8);
@@ -497,26 +502,20 @@ html[lang="kk"] .hero-title { max-width: 16ch; }
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  margin-bottom: -8px;
 }
 
-/* Education timeline */
-.timeline {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-  margin-top: auto;
-}
-.timeline li {
+/* Education: simple list with dividers */
+.edu-list { display: grid; }
+.edu-list li {
   display: grid;
   gap: 4px;
-  align-content: start;
-  padding: 20px;
-  border-radius: var(--radius-md);
-  background: rgba(255, 255, 255, 0.7);
-  border: 1px solid var(--line);
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
 }
-.timeline-title { font-weight: 600; font-size: 1.05rem; line-height: 1.35; margin-top: 8px; }
+.edu-list li:first-child { padding-top: 0; border-top: 0; }
+.edu-list li:last-child { padding-bottom: 0; }
+.edu-name { margin-top: 8px; font-size: 1.08rem; font-weight: 600; line-height: 1.4; }
+.edu-meta { color: var(--ink-soft); font-size: 0.95rem; line-height: 1.5; }
 
 .chip {
   justify-self: start;
@@ -529,22 +528,17 @@ html[lang="kk"] .hero-title { max-width: 16ch; }
 }
 .chip-peach { background: var(--peach); color: #7a2e16; }
 
-/* Plans */
-.plans-text {
-  margin-top: auto;
-  font-family: var(--serif);
-  font-size: clamp(1.3rem, 2vw, 1.6rem);
-  line-height: 1.35;
-}
+/* Skills: two groups separated by a line */
+.skill-group { display: grid; gap: 14px; }
+.skill-group + .skill-group { padding-top: 24px; border-top: 1px solid var(--line); }
 
-/* Skills */
 .check-list { display: grid; gap: 10px; }
-.check-list li { position: relative; padding-left: 28px; font-weight: 500; }
+.check-list li { position: relative; padding-left: 28px; font-weight: 500; line-height: 1.5; }
 .check-list li::before {
   content: "";
   position: absolute;
   left: 0;
-  top: 0.45em;
+  top: 0.2em;
   width: 16px;
   height: 16px;
   border-radius: 50%;
@@ -553,6 +547,7 @@ html[lang="kk"] .hero-title { max-width: 16ch; }
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0Zm3.6 6.1-4.2 4.2a.8.8 0 0 1-1.1 0L4.4 8.4a.8.8 0 1 1 1.1-1.1l1.4 1.4 3.6-3.7a.8.8 0 1 1 1.1 1.1Z'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
+/* Tags never break inside a word */
 .tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .tags li {
   padding: 6px 14px;
@@ -561,38 +556,53 @@ html[lang="kk"] .hero-title { max-width: 16ch; }
   border: 1px solid var(--line);
   font-size: 0.85rem;
   font-weight: 500;
+  white-space: nowrap;
 }
 
-/* Projects */
+/* Projects: full-width card with two equal columns */
 .projects {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-  flex: 1;
+  gap: clamp(16px, 2vw, 24px);
 }
 .project {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  padding: 22px;
+  padding: clamp(22px, 2.4vw, 30px);
   border-radius: var(--radius-md);
   background: rgba(255, 255, 255, 0.72);
   border: 1px solid var(--line);
   transition: background-color 0.3s;
 }
 .project:hover { background: #fff; }
-.project p { color: var(--ink-soft); }
-.project .tags { margin-top: auto; padding-top: 4px; }
+.project p { color: var(--ink-soft); max-width: 46ch; }
+.project .tags { margin-top: auto; padding-top: 8px; }
 .project-num {
   font-family: var(--serif);
   font-style: italic;
   font-size: 1.1rem;
   color: var(--accent-2);
 }
-.project-title { font-size: 1.15rem; font-weight: 600; line-height: 1.3; }
+.project-title { font-size: 1.2rem; font-weight: 600; line-height: 1.3; }
+
+/* Future plans: horizontal banner */
+.card-plans {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px 48px;
+}
+.plans-text {
+  max-width: 30ch;
+  font-family: var(--serif);
+  font-size: clamp(1.4rem, 2.6vw, 2.1rem);
+  line-height: 1.3;
+  text-align: right;
+}
 
 /* Icon lists (achievements, activities) */
-.icon-list { display: grid; gap: 14px; margin-top: auto; }
+.icon-list { display: grid; gap: 14px; }
 .icon-list li {
   display: flex;
   align-items: flex-start;
@@ -614,7 +624,7 @@ html[lang="kk"] .hero-title { max-width: 16ch; }
 .icon-list span { padding-top: 6px; }
 
 /* Interests */
-.big-chips { display: grid; gap: 12px; margin-top: auto; }
+.big-chips { display: grid; gap: 12px; }
 .big-chips li {
   display: flex;
   align-items: center;
@@ -769,12 +779,12 @@ html[lang="kk"] .hero-title { max-width: 16ch; }
 @media (max-width: 1024px) {
   .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .card-education,
-  .card-projects,
-  .card-achievements { grid-column: span 2; }
-  .card-plans,
   .card-skills,
   .card-interests,
   .card-activities { grid-column: span 1; }
+  .card-projects,
+  .card-achievements,
+  .card-plans { grid-column: span 2; }
 }
 
 @media (max-width: 760px) {
@@ -786,8 +796,13 @@ html[lang="kk"] .hero-title { max-width: 16ch; }
 @media (max-width: 640px) {
   .bento { grid-template-columns: 1fr; }
   .bento > .card { grid-column: auto; }
-  .timeline,
   .projects { grid-template-columns: 1fr; }
+  .tags { gap: 6px; }
+  .tags li { padding: 5px 11px; font-size: 0.8rem; }
+  .card { padding: 22px 20px; }
+  .project { padding: 18px 16px; }
+  .card-plans { flex-direction: column; align-items: flex-start; }
+  .plans-text { text-align: left; }
   .hero { min-height: auto; padding-bottom: 120px; }
   .hero-actions { flex-direction: column; align-items: stretch; }
   .btn-dark { justify-content: center; }
