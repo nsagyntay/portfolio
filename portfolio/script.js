@@ -1,6 +1,15 @@
 (function () {
   "use strict";
 
+  // Mark that JavaScript works. CSS hides content for the fade-in and moves
+  // links into the ☰ menu ONLY when this class exists, so if this file
+  // fails to load, the page stays fully visible and usable.
+  document.documentElement.classList.add("js");
+
+  // translations.js may fail to load: then the page stays in English.
+  const HAS_TRANSLATIONS = typeof TRANSLATIONS === "object" && TRANSLATIONS !== null;
+  const FALLBACK_LABELS = { menuOpen: "Open menu", menuClose: "Close menu" };
+
   const SUPPORTED = ["en", "ru", "kk"];
   const DEFAULT_LANG = "en";
   const STORAGE_KEY = "portfolio-lang";
@@ -12,6 +21,7 @@
   const menuToggle = document.getElementById("menu-toggle");
   const menuIcon = menuToggle.querySelector(".menu-icon");
   const langButtons = document.querySelectorAll(".lang-btn");
+  const langSwitcher = document.querySelector(".lang-switcher");
 
   let currentLang = DEFAULT_LANG;
 
@@ -35,7 +45,8 @@
   }
 
   function t(key) {
-    const dict = TRANSLATIONS[currentLang];
+    if (!HAS_TRANSLATIONS) return FALLBACK_LABELS[key];
+    const dict = TRANSLATIONS[currentLang] || TRANSLATIONS[DEFAULT_LANG];
     return key in dict ? dict[key] : TRANSLATIONS[DEFAULT_LANG][key];
   }
 
@@ -166,5 +177,12 @@
   /* ---------- Init ---------- */
 
   document.getElementById("year").textContent = new Date().getFullYear();
-  applyLanguage(getSavedLanguage());
+
+  if (HAS_TRANSLATIONS) {
+    applyLanguage(getSavedLanguage());
+  } else {
+    // Without translations the language buttons cannot work, so hide them.
+    langSwitcher.style.display = "none";
+    console.warn("translations.js did not load: showing the English version.");
+  }
 })();

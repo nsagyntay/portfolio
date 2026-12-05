@@ -82,7 +82,7 @@ const TRANSLATIONS = {
     "contact.text": "Write to me by email or take a look at my work on GitHub.",
     "contact.email": "Email",
 
-    "footer.privacy": "No personal data is collected on this site.",
+    "footer.privacy": "This site does not collect personal data. Fonts and icons load from Google Fonts and cdnjs.",
     "footer.made": "Made with HTML, CSS and JavaScript"
   },
 
@@ -167,7 +167,7 @@ const TRANSLATIONS = {
     "contact.text": "Напишите мне на электронную почту или посмотрите мои работы на GitHub.",
     "contact.email": "Электронная почта",
 
-    "footer.privacy": "Этот сайт не собирает персональные данные.",
+    "footer.privacy": "Этот сайт не собирает персональные данные. Шрифты и иконки загружаются с Google Fonts и cdnjs.",
     "footer.made": "Сделано на HTML, CSS и JavaScript"
   },
 
@@ -252,7 +252,7 @@ const TRANSLATIONS = {
     "contact.text": "Маған электрондық пошта арқылы жазыңыз немесе GitHub-тағы жұмыстарымды қараңыз.",
     "contact.email": "Электрондық пошта",
 
-    "footer.privacy": "Бұл сайт жеке деректерді жинамайды.",
+    "footer.privacy": "Бұл сайт жеке деректерді жинамайды. Қаріптер мен белгішелер Google Fonts және cdnjs арқылы жүктеледі.",
     "footer.made": "HTML, CSS және JavaScript арқылы жасалған"
   }
 };

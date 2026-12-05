@@ -196,6 +196,8 @@ main:focus { outline: none; }
   transition: background-color 0.2s, color 0.2s;
 }
 .lang-btn:hover { color: var(--ink); }
+/* Without JavaScript the buttons cannot work, so hide them */
+html:not(.js) .lang-switcher { display: none; }
 .lang-btn[aria-pressed="true"] { background: var(--ink); color: var(--cream); }
 
 .menu-toggle {
@@ -732,7 +734,16 @@ html[lang="kk"] .hero-title { max-width: 16ch; }
   justify-content: space-between;
   gap: 8px 24px;
 }
-.footer-privacy { display: inline-flex; align-items: center; gap: 8px; }
+/* Privacy line: own row below the other two */
+.footer-privacy {
+  order: 3;
+  flex-basis: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.82rem;
+}
+.footer-privacy i { margin-top: 0.3em; }
 
 /* ---------- Animations ---------- */
 @keyframes rise {

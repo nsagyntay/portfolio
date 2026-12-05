@@ -16,7 +16,10 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
   <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.classList.add("js");</script>
+
+  <!-- defer: scripts run in this order after the HTML is parsed -->
+  <script src="translations.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
@@ -43,9 +46,9 @@
 
       <div class="header-actions">
         <div class="lang-switcher" role="group" aria-label="Choose language" data-i18n-aria="langGroup">
-          <button type="button" class="lang-btn" data-lang="kk" lang="kk" aria-label="Қазақ тілі" aria-pressed="false">KZ</button>
-          <button type="button" class="lang-btn" data-lang="ru" lang="ru" aria-label="Русский язык" aria-pressed="false">RU</button>
-          <button type="button" class="lang-btn" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="kk" lang="kk" aria-label="KZ — Қазақ тілі" aria-pressed="false">KZ</button>
+          <button type="button" class="lang-btn" data-lang="ru" lang="ru" aria-label="RU — Русский язык" aria-pressed="false">RU</button>
+          <button type="button" class="lang-btn" data-lang="en" lang="en" aria-label="EN — English" aria-pressed="true">EN</button>
         </div>
         <button type="button" class="menu-toggle" id="menu-toggle" aria-controls="nav-list" aria-expanded="false" aria-label="Open menu">
           <span class="menu-icon" aria-hidden="true">☰</span>
@@ -272,13 +275,11 @@
       <p>© <span id="year">2026</span> <span data-i18n="name">Sagyntay Nazerke</span></p>
       <p class="footer-privacy">
         <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-        <span data-i18n="footer.privacy">No personal data is collected on this site.</span>
+        <span data-i18n="footer.privacy">This site does not collect personal data. Fonts and icons load from Google Fonts and cdnjs.</span>
       </p>
       <p data-i18n="footer.made">Made with HTML, CSS and JavaScript</p>
     </div>
   </footer>
 
-  <script src="translations.js"></script>
-  <script src="script.js"></script>
 </body>
 </html>
