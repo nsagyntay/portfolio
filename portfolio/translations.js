@@ -23,30 +23,35 @@ const TRANSLATIONS = {
     "nav.plans": "Future Plans",
     "nav.contact": "Contact",
 
-    "hero.greeting": "Hello, I'm",
-    "hero.role": "Information Systems student at KBTU",
-    "hero.text": "Welcome to my personal portfolio. Here you can learn about my studies, projects and achievements.",
-    "hero.btnProjects": "View my projects",
-    "hero.btnContact": "Contact me",
+    "hero.badge": "Information Systems student · KBTU",
+    "hero.titleBefore": "Hi, I'm Nazerke. Welcome to my ",
+    "hero.titleAccent": "portfolio",
+    "hero.titleAfter": ".",
+    "hero.intro": "I study at Kazakh-British Technical University. Here you can see my studies, projects and achievements.",
+    "hero.btnWork": "View my work",
+    "hero.linkContact": "Get in touch",
+    "hero.scroll": "Scroll",
 
     "about.title": "About Me",
-    "about.text1": "My name is Sagyntay Nazerke. I study Information Systems at the School of Information Technology and Engineering (SITE) of Kazakh-British Technical University.",
-    "about.text2": "I graduated from School No. 44 in Karkaraly. In my free time I play chess, swim and volunteer at sports events. My goal is to become a UI/UX designer.",
+    "about.lead": "My name is Sagyntay Nazerke. I study Information Systems at the School of Information Technology and Engineering (SITE) of Kazakh-British Technical University.",
+    "about.text": "I graduated from School No. 44 in Karkaraly. I enjoy chess and swimming, and my goal is to become a UI/UX designer.",
+
+    "work.eyebrow": "Portfolio",
+    "work.title": "A closer look",
 
     "education.title": "Education",
-    "edu.kbtu.status": "Current studies",
+    "edu.kbtu.status": "Now",
     "edu.kbtu.name": "Kazakh-British Technical University (KBTU)",
     "edu.kbtu.school": "School of Information Technology and Engineering (SITE)",
     "edu.kbtu.major": "Major: Information Systems",
-    "edu.school.status": "Previous school",
+    "edu.school.status": "Before",
     "edu.school.name": "School No. 44, Karkaraly",
-    "edu.school.detail": "Secondary education",
 
     "skills.title": "Skills",
     "skills.subjectsTitle": "Completed subjects",
     "skills.webdev": "Web Development",
     "skills.oop": "Object-Oriented Programming (OOP)",
-    "skills.techTitle": "Technologies I have used",
+    "skills.techTitle": "Technologies",
 
     "projects.title": "Projects",
     "proj1.title": "Personal Portfolio Website",
@@ -63,22 +68,22 @@ const TRANSLATIONS = {
     "ach.olympiads": "Participant of mathematics olympiads",
 
     "interests.title": "Interests",
-    "interests.intro": "What I enjoy doing in my free time.",
     "interests.chess": "Chess",
     "interests.swimming": "Swimming",
 
     "activities.title": "Activities",
-    "activities.volTitle": "Volunteering at sports events",
-    "activities.volText": "I help as a volunteer at sports events.",
+    "act.basketball": "Former member of a basketball club",
+    "act.chessClub": "Member of a chess club",
 
     "plans.title": "Future Plans",
-    "plans.text": "My goal is to become a UI/UX designer and create interfaces that are clear and easy to use.",
+    "plans.text": "My goal is to become a UI/UX designer.",
 
-    "contact.title": "Contact",
+    "contact.eyebrow": "Contact",
+    "contact.title": "Let's get in touch",
     "contact.text": "Write to me by email or take a look at my work on GitHub.",
     "contact.email": "Email",
-    "contact.privacy": "This is a personal study portfolio. It does not collect any personal data.",
 
+    "footer.privacy": "No personal data is collected on this site.",
     "footer.made": "Made with HTML, CSS and JavaScript"
   },
 
@@ -104,30 +109,35 @@ const TRANSLATIONS = {
     "nav.plans": "Планы на будущее",
     "nav.contact": "Контакты",
 
-    "hero.greeting": "Здравствуйте, меня зовут",
-    "hero.role": "Студентка специальности «Информационные системы» в КБТУ",
-    "hero.text": "Добро пожаловать в моё личное портфолио. Здесь вы можете узнать о моей учёбе, проектах и достижениях.",
-    "hero.btnProjects": "Мои проекты",
-    "hero.btnContact": "Связаться со мной",
+    "hero.badge": "Студентка «Информационных систем» · КБТУ",
+    "hero.titleBefore": "Привет! Я Назерке. Добро пожаловать в моё ",
+    "hero.titleAccent": "портфолио",
+    "hero.titleAfter": ".",
+    "hero.intro": "Я учусь в Казахстанско-Британском техническом университете. Здесь вы найдёте информацию о моей учёбе, проектах и достижениях.",
+    "hero.btnWork": "Мои работы",
+    "hero.linkContact": "Связаться со мной",
+    "hero.scroll": "Вниз",
 
     "about.title": "Обо мне",
-    "about.text1": "Меня зовут Сагынтай Назерке. Я учусь по специальности «Информационные системы» в Школе информационных технологий и инженерии (SITE) Казахстанско-Британского технического университета.",
-    "about.text2": "Я окончила школу № 44 в Каркаралинске. В свободное время играю в шахматы, занимаюсь плаванием и работаю волонтёром на спортивных мероприятиях. Моя цель — стать UI/UX-дизайнером.",
+    "about.lead": "Меня зовут Сагынтай Назерке. Я учусь по специальности «Информационные системы» в Школе информационных технологий и инженерии (SITE) Казахстанско-Британского технического университета.",
+    "about.text": "Я окончила школу № 44 в Каркаралинске. Увлекаюсь шахматами и плаванием, а моя цель — стать UI/UX-дизайнером.",
+
+    "work.eyebrow": "Портфолио",
+    "work.title": "Подробнее обо мне",
 
     "education.title": "Образование",
-    "edu.kbtu.status": "Учусь сейчас",
+    "edu.kbtu.status": "Сейчас",
     "edu.kbtu.name": "Казахстанско-Британский технический университет (КБТУ)",
     "edu.kbtu.school": "Школа информационных технологий и инженерии (SITE)",
     "edu.kbtu.major": "Специальность: Информационные системы",
-    "edu.school.status": "Предыдущее место учёбы",
+    "edu.school.status": "Ранее",
     "edu.school.name": "Школа № 44, г. Каркаралинск",
-    "edu.school.detail": "Среднее образование",
 
     "skills.title": "Навыки",
     "skills.subjectsTitle": "Пройденные дисциплины",
     "skills.webdev": "Веб-разработка",
     "skills.oop": "Объектно-ориентированное программирование (ООП)",
-    "skills.techTitle": "Технологии, с которыми я работала",
+    "skills.techTitle": "Технологии",
 
     "projects.title": "Проекты",
     "proj1.title": "Личный сайт-портфолио",
@@ -144,22 +154,22 @@ const TRANSLATIONS = {
     "ach.olympiads": "Участница математических олимпиад",
 
     "interests.title": "Интересы",
-    "interests.intro": "Чем я люблю заниматься в свободное время.",
     "interests.chess": "Шахматы",
     "interests.swimming": "Плавание",
 
     "activities.title": "Деятельность",
-    "activities.volTitle": "Волонтёрство на спортивных мероприятиях",
-    "activities.volText": "Я помогаю в качестве волонтёра на спортивных мероприятиях.",
+    "act.basketball": "Состояла в баскетбольном клубе",
+    "act.chessClub": "Состою в шахматном клубе",
 
     "plans.title": "Планы на будущее",
-    "plans.text": "Моя цель — стать UI/UX-дизайнером и создавать понятные и удобные интерфейсы.",
+    "plans.text": "Моя цель — стать UI/UX-дизайнером.",
 
-    "contact.title": "Контакты",
+    "contact.eyebrow": "Контакты",
+    "contact.title": "Давайте свяжемся",
     "contact.text": "Напишите мне на электронную почту или посмотрите мои работы на GitHub.",
     "contact.email": "Электронная почта",
-    "contact.privacy": "Это личное учебное портфолио. Сайт не собирает никаких персональных данных.",
 
+    "footer.privacy": "Этот сайт не собирает персональные данные.",
     "footer.made": "Сделано на HTML, CSS и JavaScript"
   },
 
@@ -185,30 +195,35 @@ const TRANSLATIONS = {
     "nav.plans": "Болашақ жоспарлар",
     "nav.contact": "Байланыс",
 
-    "hero.greeting": "Сәлеметсіз бе, менің атым",
-    "hero.role": "ҚБТУ, «Ақпараттық жүйелер» мамандығының студенті",
-    "hero.text": "Жеке портфолиома қош келдіңіз! Мұнда менің оқуым, жобаларым және жетістіктерім туралы біле аласыз.",
-    "hero.btnProjects": "Жобаларымды көру",
-    "hero.btnContact": "Маған хабарласу",
+    "hero.badge": "«Ақпараттық жүйелер» студенті · ҚБТУ",
+    "hero.titleBefore": "Сәлем! Мен — Назерке. ",
+    "hero.titleAccent": "Портфолиома",
+    "hero.titleAfter": " қош келдіңіз!",
+    "hero.intro": "Қазақстан-Британ техникалық университетінде оқимын. Мұнда менің оқуым, жобаларым және жетістіктерім туралы біле аласыз.",
+    "hero.btnWork": "Жұмыстарымды көру",
+    "hero.linkContact": "Хабарласу",
+    "hero.scroll": "Төмен",
 
     "about.title": "Мен туралы",
-    "about.text1": "Менің атым — Сағынтай Назерке. Қазақстан-Британ техникалық университетінің Ақпараттық технологиялар және инженерия мектебінде (SITE) «Ақпараттық жүйелер» мамандығы бойынша оқимын.",
-    "about.text2": "Қарқаралыдағы №44 мектепті бітірдім. Бос уақытымда шахмат ойнаймын, жүзумен айналысамын және спорттық іс-шараларда волонтер боламын. Менің мақсатым — UI/UX дизайнер болу.",
+    "about.lead": "Менің атым — Сағынтай Назерке. Қазақстан-Британ техникалық университетінің Ақпараттық технологиялар және инженерия мектебінде (SITE) «Ақпараттық жүйелер» мамандығы бойынша оқимын.",
+    "about.text": "Қарқаралыдағы №44 мектепті бітірдім. Шахмат пен жүзуді ұнатамын, ал менің мақсатым — UI/UX дизайнер болу.",
+
+    "work.eyebrow": "Портфолио",
+    "work.title": "Толығырақ",
 
     "education.title": "Білім",
-    "edu.kbtu.status": "Қазір оқып жүрмін",
+    "edu.kbtu.status": "Қазір",
     "edu.kbtu.name": "Қазақстан-Британ техникалық университеті (ҚБТУ)",
     "edu.kbtu.school": "Ақпараттық технологиялар және инженерия мектебі (SITE)",
     "edu.kbtu.major": "Мамандығы: Ақпараттық жүйелер",
-    "edu.school.status": "Бұрынғы оқу орны",
+    "edu.school.status": "Бұрын",
     "edu.school.name": "№44 мектеп, Қарқаралы",
-    "edu.school.detail": "Орта білім",
 
     "skills.title": "Дағдылар",
     "skills.subjectsTitle": "Оқып бітірген пәндер",
     "skills.webdev": "Веб-әзірлеу",
     "skills.oop": "Объектіге бағдарланған бағдарламалау (ОББ)",
-    "skills.techTitle": "Мен қолданған технологиялар",
+    "skills.techTitle": "Технологиялар",
 
     "projects.title": "Жобалар",
     "proj1.title": "Жеке портфолио сайты",
@@ -225,22 +240,22 @@ const TRANSLATIONS = {
     "ach.olympiads": "Математика олимпиадаларының қатысушысы",
 
     "interests.title": "Қызығушылықтар",
-    "interests.intro": "Бос уақытымда айналысқанды ұнататын істерім.",
     "interests.chess": "Шахмат",
     "interests.swimming": "Жүзу",
 
     "activities.title": "Белсенділік",
-    "activities.volTitle": "Спорттық іс-шараларда волонтерлік",
-    "activities.volText": "Спорттық іс-шараларда волонтер ретінде көмектесемін.",
+    "act.basketball": "Баскетбол клубының бұрынғы мүшесі",
+    "act.chessClub": "Шахмат клубының мүшесі",
 
     "plans.title": "Болашақ жоспарлар",
-    "plans.text": "Менің мақсатым — UI/UX дизайнер болып, түсінікті әрі қолдануға ыңғайлы интерфейстер жасау.",
+    "plans.text": "Менің мақсатым — UI/UX дизайнер болу.",
 
-    "contact.title": "Байланыс",
+    "contact.eyebrow": "Байланыс",
+    "contact.title": "Хабарласайық",
     "contact.text": "Маған электрондық пошта арқылы жазыңыз немесе GitHub-тағы жұмыстарымды қараңыз.",
     "contact.email": "Электрондық пошта",
-    "contact.privacy": "Бұл — жеке оқу портфолиосы. Сайт ешқандай жеке деректер жинамайды.",
 
+    "footer.privacy": "Бұл сайт жеке деректерді жинамайды.",
     "footer.made": "HTML, CSS және JavaScript арқылы жасалған"
   }
 };

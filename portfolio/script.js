@@ -6,9 +6,10 @@
   const STORAGE_KEY = "portfolio-lang";
 
   const header = document.querySelector(".site-header");
-  const mainNav = document.getElementById("main-nav");
-  const menuToggle = document.getElementById("menu-toggle");
+  const MOBILE = window.matchMedia("(max-width: 1199px)"); // same breakpoint as in styles.css
   const navList = document.getElementById("nav-list");
+  const navLinks = navList.querySelectorAll("a");
+  const menuToggle = document.getElementById("menu-toggle");
   const menuIcon = menuToggle.querySelector(".menu-icon");
   const langButtons = document.querySelectorAll(".lang-btn");
 
@@ -21,7 +22,7 @@
       const saved = localStorage.getItem(STORAGE_KEY);
       return SUPPORTED.includes(saved) ? saved : DEFAULT_LANG;
     } catch (e) {
-      return DEFAULT_LANG; // localStorage can be blocked
+      return DEFAULT_LANG; // storage can be blocked by the browser
     }
   }
 
@@ -29,13 +30,13 @@
     try {
       localStorage.setItem(STORAGE_KEY, lang);
     } catch (e) {
-      /* ignore: the page still works without saving */
+      /* the page still works without saving */
     }
   }
 
   function t(key) {
-    const dict = TRANSLATIONS[currentLang] || TRANSLATIONS[DEFAULT_LANG];
-    return dict[key] !== undefined ? dict[key] : TRANSLATIONS[DEFAULT_LANG][key];
+    const dict = TRANSLATIONS[currentLang];
+    return key in dict ? dict[key] : TRANSLATIONS[DEFAULT_LANG][key];
   }
 
   function applyLanguage(lang) {
@@ -62,7 +63,6 @@
     });
 
     updateMenuLabel();
-    updateNavLayout();
     saveLanguage(currentLang);
   }
 
@@ -94,12 +94,10 @@
     setMenu(!isMenuOpen());
   });
 
-  // Close the menu after choosing a section
   navList.addEventListener("click", function (event) {
-    if (event.target.closest("a") && header.classList.contains("is-collapsed")) setMenu(false);
+    if (event.target.closest("a") && isMenuOpen()) setMenu(false);
   });
 
-  // Close with Escape and return focus to the button
   document.addEventListener("keydown", function (event) {
     if (event.key === "Escape" && isMenuOpen()) {
       setMenu(false);
@@ -107,33 +105,32 @@
     }
   });
 
-  // Close when clicking outside the header
   document.addEventListener("click", function (event) {
     if (isMenuOpen() && !event.target.closest(".site-header")) setMenu(false);
   });
 
-  // Show the ☰ menu only when the links don't fit on one line.
-  // Checked on resize and after every language change.
-  function updateNavLayout() {
-    const wasCollapsed = header.classList.contains("is-collapsed");
-    header.classList.remove("is-collapsed");
-    const collapse = window.innerWidth < 768 || navList.scrollWidth > mainNav.clientWidth;
-    header.classList.toggle("is-collapsed", collapse);
-    if (wasCollapsed && !collapse) setMenu(false);
-  }
-
-  let resizeTimer;
-  window.addEventListener("resize", function () {
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(updateNavLayout, 100);
+  // Close the open menu when the screen becomes wide (desktop layout)
+  MOBILE.addEventListener("change", function (e) {
+    if (!e.matches) setMenu(false);
   });
 
-  /* ---------- Active link + reveal animation ---------- */
+  /* ---------- Header shadow on scroll ---------- */
 
-  const sections = document.querySelectorAll("main section[id]");
-  const navLinks = navList.querySelectorAll("a");
+  function onScroll() {
+    header.classList.toggle("is-scrolled", window.scrollY > 8);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- Active link + fade-in on scroll ---------- */
+
+  const revealItems = document.querySelectorAll(".reveal");
 
   if ("IntersectionObserver" in window) {
+    const targets = Array.from(navLinks)
+      .map(function (link) { return document.querySelector(link.getAttribute("href")); })
+      .filter(Boolean);
+
     const activeObserver = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
@@ -148,7 +145,7 @@
       },
       { rootMargin: "-45% 0px -50% 0px" }
     );
-    sections.forEach(function (s) { activeObserver.observe(s); });
+    targets.forEach(function (el) { activeObserver.observe(el); });
 
     const revealObserver = new IntersectionObserver(
       function (entries, observer) {
@@ -159,15 +156,11 @@
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
     );
-    document.querySelectorAll(".reveal").forEach(function (el) {
-      revealObserver.observe(el);
-    });
+    revealItems.forEach(function (el) { revealObserver.observe(el); });
   } else {
-    document.querySelectorAll(".reveal").forEach(function (el) {
-      el.classList.add("is-visible");
-    });
+    revealItems.forEach(function (el) { el.classList.add("is-visible"); });
   }
 
   /* ---------- Init ---------- */
