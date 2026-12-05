@@ -1,0 +1,19 @@
+sequenceDiagram
+    actor V as Visitor
+    participant P as index.html
+    participant S as script.js
+    participant T as translations.js
+    participant L as localStorage
+    V->>P: Opens the website
+    P->>S: Page loaded
+    S->>L: Get saved language
+    L-->>S: Saved language or empty
+    S->>T: Get texts (default: English)
+    T-->>S: Texts
+    S->>P: Show texts, set lang attribute
+    V->>P: Clicks "ҚАЗ"
+    P->>S: setLanguage("kk")
+    S->>T: Get Kazakh texts
+    T-->>S: Kazakh texts
+    S->>P: Replace texts, set lang="kk"
+    S->>L: Save "kk"

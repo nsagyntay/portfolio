@@ -1,0 +1,15 @@
+flowchart LR
+    H[InfinityFree hosting - HTTPS] --> A
+    subgraph Browser
+        A[index.html<br/>structure]
+        B[styles.css<br/>design]
+        C[script.js<br/>logic]
+        D[translations.js<br/>KZ / RU / EN texts]
+        E[(localStorage<br/>saved language)]
+        F[Font Awesome<br/>icons]
+    end
+    A --> B
+    A --> C
+    A --> F
+    C --> D
+    C --> E
